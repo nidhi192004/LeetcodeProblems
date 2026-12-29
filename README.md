@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0268-missing-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0374-guess-number-higher-or-lower) |
 ## Sorting
 |  |
 | ------- |
@@ -223,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0196-delete-duplicate-emails](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0196-delete-duplicate-emails) |
 | [0577-employee-bonus](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0577-employee-bonus) |
 | [0627-swap-sex-of-employees](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0627-swap-sex-of-employees) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
