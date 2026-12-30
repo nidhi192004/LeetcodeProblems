@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0290-word-pattern) |
 | [0301-remove-invalid-parentheses](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0301-remove-invalid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0680-valid-palindrome-ii) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/nidhi192004/LeetcodeProblems/tree/master/0290-word-pattern) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/nidhi192004/LeetcodeProblems/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Stack
 |  |
